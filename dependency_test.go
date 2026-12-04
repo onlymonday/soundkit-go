@@ -8,7 +8,7 @@ import (
 
 	pcm "github.com/go-audio/audio"
 	"github.com/go-audio/wav"
-	"github.com/hajimehoshi/go-mp3"
+	"github.com/onlymonday/go-mp3"
 )
 
 func TestWAVDependencyDecodesPCM16Fixture(t *testing.T) {

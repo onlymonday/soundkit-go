@@ -9,7 +9,7 @@ import (
 	"io"
 	"time"
 
-	mp3 "github.com/hajimehoshi/go-mp3"
+	mp3 "github.com/onlymonday/go-mp3"
 )
 
 type mp3PCMReader struct {
